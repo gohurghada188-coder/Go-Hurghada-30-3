@@ -1,0 +1,12 @@
+Analyzing go_hurghada - goog...                                 
+
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\onboarding1_screen.dart:24:17 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\onboarding1_screen.dart:37:21 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\onboarding1_screen.dart:76:21 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\onboarding2_screen.dart:37:21 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\onboarding2_screen.dart:47:21 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\onboarding2_screen.dart:78:21 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\otp_verification_screen.dart:172:28 - prefer_single_quotes
+   info - Unnecessary use of double quotes - lib\features\auth\presentation\screens\splash_screen.dart:46:15 - prefer_single_quotes
+   info - The 'if' statement could be replaced by a null-aware assignment - lib\features\hotel\presentation\screens\hotel_results_screen.dart:25:5 - prefer_conditional_assignment
+
